@@ -1,1 +1,0 @@
-# Środowisko developerskie
