@@ -16,6 +16,7 @@ value: addSbtPlugin("com.typesafe.sbteclipse" % "sbteclipse-plugin" % "5.2.4")
 
 ### create eclipse project
 $ sbt eclipse
+
 Import Existing Projects into Workspace
 
 ### Eclipse
