@@ -17,10 +17,10 @@ USER - account you have on the PW machine
 6. Save the session and connect
 
 ## Linux/Mac OS X
-`ssh -L LOCAL_PORT:PIK_SERVER:REMOTE_PORT USER@PW_SERVER`
+`ssh -L LOCAL_PORT:PIK_SERVER:REMOTE_PORT -N USER@PW_SERVER`
 
 You can specify multiple ports in one command too
 
-`ssh -L LP1:PIK_SERVER:RP1 -L LP2:PIK_SERVER:RP2 -L LP3:PIK_SERVER:RP3 USER@PW_SERVER`
+`ssh -L LP1:PIK_SERVER:RP1 -L LP2:PIK_SERVER:RP2 -L LP3:PIK_SERVER:RP3 -N USER@PW_SERVER`
 
 As long as the secure shell is connected and running, localhost:LOCAL_PORT will direct all traffic to PIK_SERVER:REMOTE_PORT through PW_SERVER.
