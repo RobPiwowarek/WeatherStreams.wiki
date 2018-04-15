@@ -27,3 +27,8 @@ https://www.primefaces.org/primeng/#/
 https://softwaremill.com/comparing-scala-relational-database-access-libraries/  
 http://slick.lightbend.com/docs/  
 http://slick.lightbend.com/doc/3.0.0/gettingstarted.html  
+
+# Notifications
+### Email
+https://docs.oracle.com/cd/E18930_01/html/821-2418/fwfiy.html
+https://alvinalexander.com/scala/scala-import-java-classes-packages-examples
