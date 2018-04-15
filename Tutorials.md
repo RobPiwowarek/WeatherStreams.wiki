@@ -33,11 +33,11 @@ http://slick.lightbend.com/doc/3.0.0/gettingstarted.html
 https://docs.oracle.com/cd/E18930_01/html/821-2418/fwfiy.html  
 https://alvinalexander.com/scala/scala-import-java-classes-packages-examples
 ### Reddit
-https://github.com/reddit-archive/reddit/wiki/API
-https://github.com/reddit-archive/reddit/wiki/OAuth2
-https://www.reddit.com/dev/api#POST_api_compose
+https://github.com/reddit-archive/reddit/wiki/API  
+https://github.com/reddit-archive/reddit/wiki/OAuth2  
+https://www.reddit.com/dev/api#POST_api_compose  
 ### Slack
-https://api.slack.com/
-https://api.slack.com/bot-users
-https://api.slack.com/docs/message-formatting
+https://api.slack.com/  
+https://api.slack.com/bot-users  
+https://api.slack.com/docs/message-formatting  
 
