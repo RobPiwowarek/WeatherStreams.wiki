@@ -30,5 +30,5 @@ http://slick.lightbend.com/doc/3.0.0/gettingstarted.html
 
 # Notifications
 ### Email
-https://docs.oracle.com/cd/E18930_01/html/821-2418/fwfiy.html
+https://docs.oracle.com/cd/E18930_01/html/821-2418/fwfiy.html  
 https://alvinalexander.com/scala/scala-import-java-classes-packages-examples
