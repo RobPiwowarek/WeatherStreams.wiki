@@ -2,7 +2,7 @@
 
 ## Ubuntu
 ### instalacja scali
-$ sudo apt-get istall scala
+$ sudo apt-get install scala
 
 ### instalacja SBT
 $ echo "deb https://dl.bintray.com/sbt/debian /" | sudo tee -a /etc/apt/sources.list.d/sbt.list <br/>
@@ -21,3 +21,12 @@ Import Existing Projects into Workspace
 
 ### Eclipse
 instalacja Scala IDE z Eclipse marketspace
+
+### Nexus  
+~/.sbt/repositories    
+```
+[repositories]
+  local
+  my-maven-proxy-releases: http://localhost:8081/repository/weatherstreams-group/
+
+```
